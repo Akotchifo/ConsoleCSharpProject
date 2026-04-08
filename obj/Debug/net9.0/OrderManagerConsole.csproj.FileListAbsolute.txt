@@ -1,0 +1,14 @@
+C:\Users\tobi.adihou\Documents\projetCS\OrderManagerConsole\bin\Debug\net9.0\OrderManagerConsole.exe
+C:\Users\tobi.adihou\Documents\projetCS\OrderManagerConsole\bin\Debug\net9.0\OrderManagerConsole.deps.json
+C:\Users\tobi.adihou\Documents\projetCS\OrderManagerConsole\bin\Debug\net9.0\OrderManagerConsole.runtimeconfig.json
+C:\Users\tobi.adihou\Documents\projetCS\OrderManagerConsole\bin\Debug\net9.0\OrderManagerConsole.dll
+C:\Users\tobi.adihou\Documents\projetCS\OrderManagerConsole\bin\Debug\net9.0\OrderManagerConsole.pdb
+C:\Users\tobi.adihou\Documents\projetCS\OrderManagerConsole\obj\Debug\net9.0\OrderManagerConsole.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tobi.adihou\Documents\projetCS\OrderManagerConsole\obj\Debug\net9.0\OrderManagerConsole.AssemblyInfoInputs.cache
+C:\Users\tobi.adihou\Documents\projetCS\OrderManagerConsole\obj\Debug\net9.0\OrderManagerConsole.AssemblyInfo.cs
+C:\Users\tobi.adihou\Documents\projetCS\OrderManagerConsole\obj\Debug\net9.0\OrderManagerConsole.csproj.CoreCompileInputs.cache
+C:\Users\tobi.adihou\Documents\projetCS\OrderManagerConsole\obj\Debug\net9.0\OrderManagerConsole.dll
+C:\Users\tobi.adihou\Documents\projetCS\OrderManagerConsole\obj\Debug\net9.0\refint\OrderManagerConsole.dll
+C:\Users\tobi.adihou\Documents\projetCS\OrderManagerConsole\obj\Debug\net9.0\OrderManagerConsole.pdb
+C:\Users\tobi.adihou\Documents\projetCS\OrderManagerConsole\obj\Debug\net9.0\OrderManagerConsole.genruntimeconfig.cache
+C:\Users\tobi.adihou\Documents\projetCS\OrderManagerConsole\obj\Debug\net9.0\ref\OrderManagerConsole.dll
